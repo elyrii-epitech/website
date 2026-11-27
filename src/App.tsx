@@ -5,11 +5,12 @@ import {
   BookOpenText,
   ChevronRight,
   Download,
+  Github,
   HeartPulse,
   Instagram,
   Menu,
   MessageCircle,
-  Moon,
+  Smartphone,
   Trophy,
   Waves,
   X,
@@ -424,20 +425,30 @@ export default function App() {
 
                 <div className="final-hub-actions">
                   <div className="store-row">
-                    <MagneticButton className="store-button" ariaLabel="Télécharger Elyrii sur App Store" strength={12}>
-                      <Moon size={18} />
+                    <a
+                      className="store-button"
+                      href="https://testflight.apple.com/join/J6EGMXYV"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <Smartphone size={18} aria-hidden="true" />
+                      <span>
+                        <small>Bêta iOS sur</small>
+                        TestFlight
+                      </span>
+                    </a>
+                    <a
+                      className="store-button"
+                      href="https://github.com/elyrii-epitech/Elyrii/releases"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <Github size={18} aria-hidden="true" />
                       <span>
                         <small>Télécharger sur</small>
-                        App Store
+                        GitHub
                       </span>
-                    </MagneticButton>
-                    <MagneticButton className="store-button" ariaLabel="Télécharger Elyrii sur Google Play" strength={12}>
-                      <Download size={18} />
-                      <span>
-                        <small>Télécharger sur</small>
-                        Google Play
-                      </span>
-                    </MagneticButton>
+                    </a>
                   </div>
 
                   <a
